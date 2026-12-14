@@ -1,142 +1,80 @@
-<!-- Put this file at the ROOT of the repo named exactly "kritikamandale" (github.com/kritikamandale/kritikamandale)
-     and the two SVGs inside an /assets folder. -->
+<!-- Profile README: banner.svg and divider.svg sit in the same folder as this file -->
 
 <p align="center">
-  <img src="./assets/banner.svg" alt="Kritika Mandale - Full Stack and AI Developer" width="100%" />
+  <img src="./banner.svg" alt="Kritika Mandale, Full Stack and AI Developer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://kritikamandale.dev"><img src="https://img.shields.io/badge/🕹️_PORTFOLIO-kritikamandale.dev-B02618?style=for-the-badge&labelColor=3A2418" alt="Portfolio" /></a>
-  <a href="https://github.com/kritikamandale"><img src="https://img.shields.io/badge/👾_GITHUB-kritikamandale-F5DE8F?style=for-the-badge&labelColor=3A2418&color=F5DE8F&logoColor=3A2418" alt="GitHub" /></a>
-  <a href="https://instagram.com/can_did_kritika"><img src="https://img.shields.io/badge/💖_INSTAGRAM-@can__did__kritika-ff8fa3?style=for-the-badge&labelColor=3A2418" alt="Instagram" /></a>
+  <a href="https://kritikamandale.dev"><img src="https://img.shields.io/badge/portfolio-kritikamandale.dev-8b5cf6?style=for-the-badge&labelColor=2a1850" alt="Portfolio" /></a>
+  <a href="https://instagram.com/can_did_kritika"><img src="https://img.shields.io/badge/instagram-@can__did__kritika-c4b5fd?style=for-the-badge&labelColor=2a1850&logoColor=2a1850" alt="Instagram" /></a>
 </p>
+
+<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
+
+### ✦ about me
+
+Final-year **B.Tech CSBS** student at **SVPCET, Nagpur** (batch of 2027), building at the meeting point of **AI/ML and full-stack development**. I like products that feel designed, not just deployed.
+
+Previously an **AI/ML Intern at Matverse Vision**, and I'm open to full-stack and AI/ML roles.
+
+<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
+
+### ✦ experience
+
+- **AI/ML Intern · Matverse Vision**: satellite-based irrigation prediction with ERA5 / SMAP data, Random Forest and Physics-Informed Neural Networks.
+- **Intern · Trust Fintech Limited**: biometric face authentication (OpenCV) and KYC pipeline development.
+
+<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
+
+### ✦ tech stack
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-## 🎮 PLAYER 1 · PROFILE
-
-```text
-╔══════════════════════════════════════════════════════════╗
-║  NAME      : Kritika Mandale                             ║
-║  CLASS     : Full Stack & AI Developer                   ║
-║  GUILD     : B.Tech CSBS (Computer Science & Business    ║
-║              Systems), SVPCET Nagpur · Batch of 2027     ║
-║  PAST ROLE : AI/ML Intern @ Matverse Vision              ║
-║  HOME BASE : Nagpur, India 🇮🇳                            ║
-║  SIDE QUEST: Instagram creator · beauty, lifestyle, fashion ║
-║  STATUS    : Open to Full Stack + AI/ML roles ⚡          ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-I build things where **AI meets real people**, and I like products that feel *designed*, not just deployed.
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-## 🛰️ EXPERIENCE
-
-<details>
-<summary><b>💼 INTERNSHIP LEVELS (click to expand)</b></summary>
-
-- **Matverse Vision · AI/ML Intern**: satellite-based irrigation prediction models using **ERA5 / SMAP** data, **Random Forest** and **Physics-Informed Neural Networks (PINNs)**.
-- **Trust Fintech Limited · Intern**: biometric face authentication with **OpenCV**, **KYC pipeline** development, and measurable efficiency improvements.
-
-</details>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-## 🎒 INVENTORY · TECH STACK
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3A2418?style=for-the-badge&logo=python&logoColor=F5DE8F" alt="Python" />
-  <img src="https://img.shields.io/badge/C++-3A2418?style=for-the-badge&logo=cplusplus&logoColor=F5DE8F" alt="C++" />
-  <img src="https://img.shields.io/badge/TypeScript-3A2418?style=for-the-badge&logo=typescript&logoColor=F5DE8F" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-3A2418?style=for-the-badge&logo=nextdotjs&logoColor=F5DE8F" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-3A2418?style=for-the-badge&logo=react&logoColor=F5DE8F" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-3A2418?style=for-the-badge&logo=fastapi&logoColor=F5DE8F" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Supabase-3A2418?style=for-the-badge&logo=supabase&logoColor=F5DE8F" alt="Supabase" />
-  <img src="https://img.shields.io/badge/SQLite-3A2418?style=for-the-badge&logo=sqlite&logoColor=F5DE8F" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Neo4j-3A2418?style=for-the-badge&logo=neo4j&logoColor=F5DE8F" alt="Neo4j" />
-  <img src="https://img.shields.io/badge/Streamlit-3A2418?style=for-the-badge&logo=streamlit&logoColor=F5DE8F" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Python-2a1850?style=flat-square&logo=python&logoColor=ede9fe" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-2a1850?style=flat-square&logo=cplusplus&logoColor=ede9fe" alt="C++" />
+  <img src="https://img.shields.io/badge/TypeScript-2a1850?style=flat-square&logo=typescript&logoColor=ede9fe" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-2a1850?style=flat-square&logo=react&logoColor=ede9fe" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-2a1850?style=flat-square&logo=nextdotjs&logoColor=ede9fe" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-2a1850?style=flat-square&logo=fastapi&logoColor=ede9fe" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Supabase-2a1850?style=flat-square&logo=supabase&logoColor=ede9fe" alt="Supabase" />
+  <img src="https://img.shields.io/badge/SQLite-2a1850?style=flat-square&logo=sqlite&logoColor=ede9fe" alt="SQLite" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-B02618?style=for-the-badge&logo=pytorch&logoColor=F5DE8F" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Hugging_Face-B02618?style=for-the-badge&logo=huggingface&logoColor=F5DE8F" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/OpenCV-B02618?style=for-the-badge&logo=opencv&logoColor=F5DE8F" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/scikit--learn-B02618?style=for-the-badge&logo=scikitlearn&logoColor=F5DE8F" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/LangGraph-B02618?style=for-the-badge&logoColor=F5DE8F" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/Qdrant-B02618?style=for-the-badge&logoColor=F5DE8F" alt="Qdrant" />
-  <img src="https://img.shields.io/badge/Gemma-B02618?style=for-the-badge&logo=google&logoColor=F5DE8F" alt="Gemma" />
-  <img src="https://img.shields.io/badge/Gemini-B02618?style=for-the-badge&logo=googlegemini&logoColor=F5DE8F" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Claude_API-B02618?style=for-the-badge&logo=anthropic&logoColor=F5DE8F" alt="Claude API" />
+  <img src="https://img.shields.io/badge/PyTorch-4c2f9e?style=flat-square&logo=pytorch&logoColor=ede9fe" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Hugging_Face-4c2f9e?style=flat-square&logo=huggingface&logoColor=ede9fe" alt="Hugging_Face" />
+  <img src="https://img.shields.io/badge/OpenCV-4c2f9e?style=flat-square&logo=opencv&logoColor=ede9fe" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/scikit--learn-4c2f9e?style=flat-square&logo=scikitlearn&logoColor=ede9fe" alt="scikit" />
+  <img src="https://img.shields.io/badge/Neo4j-4c2f9e?style=flat-square&logo=neo4j&logoColor=ede9fe" alt="Neo4j" />
+  <img src="https://img.shields.io/badge/LangGraph-4c2f9e?style=flat-square&logoColor=ede9fe" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Qdrant-4c2f9e?style=flat-square&logoColor=ede9fe" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Gemini-4c2f9e?style=flat-square&logo=googlegemini&logoColor=ede9fe" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Claude_API-4c2f9e?style=flat-square&logo=anthropic&logoColor=ede9fe" alt="Claude_API" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Render-F5DE8F?style=for-the-badge&logo=render&logoColor=3A2418" alt="Render" />
-  <img src="https://img.shields.io/badge/Vercel-F5DE8F?style=for-the-badge&logo=vercel&logoColor=3A2418" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Kaggle-F5DE8F?style=for-the-badge&logo=kaggle&logoColor=3A2418" alt="Kaggle" />
-  <img src="https://img.shields.io/badge/Colab-F5DE8F?style=for-the-badge&logo=googlecolab&logoColor=3A2418" alt="Colab" />
-  <img src="https://img.shields.io/badge/Git-F5DE8F?style=for-the-badge&logo=git&logoColor=3A2418" alt="Git" />
-  <img src="https://img.shields.io/badge/LaTeX-F5DE8F?style=for-the-badge&logo=latex&logoColor=3A2418" alt="LaTeX" />
-  <img src="https://img.shields.io/badge/Razorpay-F5DE8F?style=for-the-badge&logo=razorpay&logoColor=3A2418" alt="Razorpay" />
-  <img src="https://img.shields.io/badge/Twilio-F5DE8F?style=for-the-badge&logo=twilio&logoColor=3A2418" alt="Twilio" />
+  <img src="https://img.shields.io/badge/Git-2a1850?style=flat-square&logo=git&logoColor=ede9fe" alt="Git" />
+  <img src="https://img.shields.io/badge/Render-2a1850?style=flat-square&logo=render&logoColor=ede9fe" alt="Render" />
+  <img src="https://img.shields.io/badge/Vercel-2a1850?style=flat-square&logo=vercel&logoColor=ede9fe" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Kaggle-2a1850?style=flat-square&logo=kaggle&logoColor=ede9fe" alt="Kaggle" />
+  <img src="https://img.shields.io/badge/Colab-2a1850?style=flat-square&logo=googlecolab&logoColor=ede9fe" alt="Colab" />
+  <img src="https://img.shields.io/badge/LaTeX-2a1850?style=flat-square&logo=latex&logoColor=ede9fe" alt="LaTeX" />
 </p>
 
-**🧠 Skill trees**
+<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
 
-```text
-AI / ML      ▸ CNNs & EfficientNetV2 · Random Forest · XGBoost · DNNs · PINNs
-             ▸ GraphRAG · vector search · knowledge graphs · agentic AI (function-calling)
-             ▸ LLM fine-tuning (LoRA, Tinker) · small open models (Gemma, Qwen)
-Full Stack   ▸ Next.js · React · FastAPI · Supabase · payments & messaging integrations
-Core CS      ▸ DSA · OOP (C++) · Expert systems & inference engines · Aptitude
-Geo / Data   ▸ Satellite data (ERA5, SMAP) · irrigation & crop modelling
-```
+### ✦ beyond code
+
+I also create content on Instagram as **[@can_did_kritika](https://instagram.com/can_did_kritika)**: beauty, lifestyle and fashion with an honest, "real girl" voice.
+
+<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
+
+### ✦ github stats
 
 <p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=kritikamandale&show_icons=true&hide_border=true&bg_color=150d2b&title_color=c4b5fd&text_color=ede9fe&icon_color=8b5cf6&ring_color=8b5cf6" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kritikamandale&layout=compact&hide_border=true&bg_color=150d2b&title_color=c4b5fd&text_color=ede9fe" alt="Top languages" />
 </p>
 
-## 💖 SIDE QUEST · THE "REAL GIRL" CREATOR
+<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
 
-Off-screen from the terminal, I run **[@can_did_kritika](https://instagram.com/can_did_kritika)**, an Instagram where beauty, lifestyle and fashion get an **honest, no-filter voice**. I'm building UGC work on one idea: skincare and beauty are confusing, so say what actually works. Content strategy, scripting and analytics are part of my toolkit too.
+### ✦ let's connect
 
-> *Code that's candid. Content that's candid.* 🪞
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-## 📊 STATS · SCOREBOARD
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kritikamandale&show_icons=true&hide_border=true&bg_color=3A2418&title_color=F5DE8F&text_color=fff4d0&icon_color=B02618&ring_color=F5DE8F" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kritikamandale&layout=compact&hide_border=true&bg_color=3A2418&title_color=F5DE8F&text_color=fff4d0" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kritikamandale&hide_border=true&background=3A2418&ring=F5DE8F&fire=B02618&currStreakLabel=F5DE8F&sideLabels=fff4d0&currStreakNum=fff4d0&sideNums=fff4d0&dates=d9c9a0" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-## 📡 PLAYER 2 WANTED · LET'S CONNECT
-
-Open to **Full Stack + AI/ML** roles and internships, hackathon teammates, open-source collabs, and UGC partnerships.
-
-- 🕹️ Portfolio: [kritikamandale.dev](https://kritikamandale.dev)
-- 👾 GitHub: [@kritikamandale](https://github.com/kritikamandale)
-- 💖 Instagram: [@can_did_kritika](https://instagram.com/can_did_kritika)
-- 💼 LinkedIn: <!-- add your LinkedIn URL here -->
-- ✉️ Email: <!-- add your email here -->
-
-<p align="center">
-  <img src="./assets/banner.svg" alt="" width="60%" />
-  <br/>
-  <code>▓▒░ GAME NOT OVER · PRESS START TO COLLABORATE ░▒▓</code>
-</p>
+[portfolio](https://kritikamandale.dev) · [github](https://github.com/kritikamandale) · [instagram](https://instagram.com/can_did_kritika) · <!-- add LinkedIn --> · <!-- add email -->
