@@ -30,63 +30,21 @@
 ╚══════════════════════════════════════════════════════════╝
 ```
 
-I build things where **AI meets real people**: crops that need water, hiring that should be explainable, skin that deserves honest analysis, and wardrobes that don't need another shopping trip. I like products that feel *designed*, not just deployed.
+I build things where **AI meets real people**, and I like products that feel *designed*, not just deployed.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## 🗺️ QUEST LOG · FEATURED PROJECTS
-
-| 🏆 Quest | What it does | Power-ups |
-|---|---|---|
-| 🌾 **FasalMitra** *(B.Tech thesis)* | AI-powered agricultural advisory and irrigation decision-support system | ML · Python · Irrigation modelling |
-| ♻️ **PlasticreteAI** *(major project)* | Predicts properties of plastic-waste composite concrete with four modules: property prediction, Bayesian optimization, BIS compliance scoring, application recommendation. Research paper written. | XGBoost · Random Forest · DNN |
-| 🧭 **HireLens** | Explainable GraphRAG hiring copilot that blends vector search with a skill knowledge graph (O\*NET / ESCO) | LangGraph · Qdrant · Neo4j · FastAPI |
-| ✨ **SkinAI / Skinest** | Computer-vision skin analysis: skin type, acne severity, Fitzpatrick tone. Aqua-glass UI, plus a look at the Indian IP and dataset-licensing landscape | EfficientNetV2 · Kaggle |
-| 🪔 **EventNest** | Smart event hosting and management platform for the Indian market, with a Pichwai-art-inspired UI | Next.js 14 · Supabase · Razorpay · Twilio · Claude API |
-| 🚨 **APSAS** | Real-time safety platform for Nagpur with agentic AI via Gemini function-calling | Gemini |
-| 🌱 **FasalDarpan** *(SIH 2026 · Team CODIGO)* | AI digital twin per farm plot for crop decisions and village early warning | Concept · Ideation |
-| 📸 **SnapVerdict** | Earlier project | — |
+## 🛰️ EXPERIENCE
 
 <details>
-<summary><b>🛰️ INTERNSHIP BOSS LEVELS (click to expand)</b></summary>
+<summary><b>💼 INTERNSHIP LEVELS (click to expand)</b></summary>
 
 - **Matverse Vision · AI/ML Intern**: satellite-based irrigation prediction models using **ERA5 / SMAP** data, **Random Forest** and **Physics-Informed Neural Networks (PINNs)**.
 - **Trust Fintech Limited · Intern**: biometric face authentication with **OpenCV**, **KYC pipeline** development, and measurable efficiency improvements.
 
 </details>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-## 🎃 HACKTOBERFEST 2026 · OPEN-SOURCE AI CHALLENGE
-
-Built a new open-model project every week:
-
-| Week | Theme | Project |
-|---|---|---|
-| 🏁 Weekend | *Build for a Friend* | **ReWear**: wardrobe outfit planner that builds a week of looks from clothes you already own (Next.js + FastAPI, Gemma for a "stylist friend" note, deterministic logic for usage tracking) |
-| 1️⃣ | *Touch Grass* | **Mother-Tongue Nature Names**: maps Marathi/Hindi plant, tree and bird names to English + scientific names. Fine-tuning lifted exact-match accuracy from **20% → 46%** (Qwen via Tinker). Gemma + Render in the stack |
-| 2️⃣ | *Side Hustle* | Idea selection for an open-model project |
-| 3️⃣ | *Slow and Steady* | **SlothPlan**: CLI that turns a messy brain-dump (English / Hinglish / Marathi) into a prioritized, time-blocked daily plan using Gemma via Hugging Face Transformers |
-| 4️⃣ | *Ghost in the Machine* | **Haunted Terminal**: a local open model whispering eerie commentary on your shell commands 👻 |
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="100%" />
-</p>
-
-## 🏅 ACHIEVEMENTS UNLOCKED
-
-- 🥉 **Second Runner-Up · OpVasion '26, IIT Delhi** (cold-chain decarbonisation case, with teammate Shreya Shende)
-- 🚀 **National-level hackathons**: NASA Space Apps Challenge (Nagpur), Hackwise (IIM Indore), OpVasion (IIT Delhi)
-- 💡 **Sundaram Pitch Fest, IIT Kharagpur**: PS3 *Lost Quote Analysis*, with a solution architecture built on free-tier tools
-- 🎯 **SIH 2026**: Team CODIGO, Agriculture track
-- 🧑‍🤝‍🧑 **Co-coordinated HackronyX**: a national-level hackathon with **250+ participants**
-- 🎓 **Career Development Centre** role for the department
-- 🎨 **Designed the CSBS department magazine** at Pallotti
-- 🌍 **Open source**: Hacktoberfest 2026, with a growing interest in the Supabase ecosystem
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
