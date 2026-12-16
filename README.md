@@ -75,6 +75,24 @@ I also create content on Instagram as **[@can_did_kritika](https://instagram.com
 
 <p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
 
+### ✦ streaks
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=kritikamandale&hide_border=true&background=150d2b&ring=8b5cf6&fire=f0abfc&currStreakLabel=c4b5fd&sideLabels=c4b5fd&currStreakNum=ede9fe&sideNums=ede9fe&dates=a78bfa" alt="GitHub streak" />
+</p>
+
+<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
+
+### ✦ contribution graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kritikamandale&bg_color=150d2b&color=c4b5fd&line=8b5cf6&point=ede9fe&area=true&area_color=8b5cf6&hide_border=true&title_color=c4b5fd" alt="Contribution graph" width="100%" />
+</p>
+
+<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
+
 ### ✦ let's connect
 
-[portfolio](https://kritikamandale.dev) · [github](https://github.com/kritikamandale) · [instagram](https://instagram.com/can_did_kritika) · <!-- add LinkedIn --> · <!-- add email -->
+[portfolio](https://kritikamandale.dev) · [github](https://github.com/kritikamandale) · [instagram](https://instagram.com/can_did_kritika)
+
+[linkedin](https://www.linkedin.com/in/kritikamandale/) · [email](kritikamandale@gmail.com)
