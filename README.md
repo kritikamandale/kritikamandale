@@ -85,4 +85,4 @@ I also create content on Instagram as **[@can_did_kritika](https://instagram.com
 
 ### ✦ let's connect
 
-[portfolio](https://kritikamandale.dev) · [github](https://github.com/kritikamandale) · [instagram](https://instagram.com/can_did_kritika)  [linkedin](https://www.linkedin.com/in/kritikamandale/) · [email](kritikamandale@gmail.com)
+[portfolio](https://kritikamandale.dev) · [github](https://github.com/kritikamandale) · [instagram](https://instagram.com/can_did_kritika) . [linkedin](https://www.linkedin.com/in/kritikamandale/) · [email](kritikamandale@gmail.com)
