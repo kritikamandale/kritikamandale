@@ -83,14 +83,6 @@ I also create content on Instagram as **[@can_did_kritika](https://instagram.com
 
 <p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
 
-### ✦ contribution graph
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/8b5cf6/kritikamandale" alt="Contribution graph" width="100%" />
-</p>
-
 ### ✦ let's connect
 
-[portfolio](https://kritikamandale.dev) · [github](https://github.com/kritikamandale) · [instagram](https://instagram.com/can_did_kritika)
-
-[linkedin](https://www.linkedin.com/in/kritikamandale/) · [email](kritikamandale@gmail.com)
+[portfolio](https://kritikamandale.dev) · [github](https://github.com/kritikamandale) · [instagram](https://instagram.com/can_did_kritika)  [linkedin](https://www.linkedin.com/in/kritikamandale/) · [email](kritikamandale@gmail.com)
