@@ -86,10 +86,8 @@ I also create content on Instagram as **[@can_did_kritika](https://instagram.com
 ### ✦ contribution graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kritikamandale&bg_color=150d2b&color=c4b5fd&line=8b5cf6&point=ede9fe&area=true&area_color=8b5cf6&hide_border=true&title_color=c4b5fd" alt="Contribution graph" width="100%" />
+  <img src="https://ghchart.rshah.org/8b5cf6/kritikamandale" alt="Contribution graph" width="100%" />
 </p>
-
-<p align="center"><img src="./divider.svg" alt="" width="100%" /></p>
 
 ### ✦ let's connect
 
